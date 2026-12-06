@@ -86,6 +86,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 ## Paid Media, Creative, and Attribution
 
 - [Advertising Skills](https://github.com/realkimbarrett/advertising-skills) - Direct-response paid acquisition, positioning, funnel architecture, creative testing, ad copy, and performance diagnosis.
+- [Kling AI Agent Skills & MCP](https://github.com/klingai-tech/claude-plugin) - MIT-licensed SKILL.md workflows and official OAuth 2.1 MCP server for generating product ad videos, storyboard keyframes, and motion-controlled campaign creatives.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Claude Code skills for Google Ads, Meta Ads, SEO, GEO, local SEO, content planning, and goal-based marketing loops.
 - [Humblytics Revenue Attributor](https://github.com/Humblytics/humblytics-marketing-skills/blob/main/skills/revenue-attributor/SKILL.md) - Connect ad spend to revenue and evaluate true ROAS.
 - [SegmentStream AI Skills](https://segmentstream.com/ai-skills) - Official prompt catalogue for data quality, attribution models, audience/traffic quality, incremental tests, marginal ROAS, and budget decisions. *(Hosted resource)*
