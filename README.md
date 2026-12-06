@@ -88,6 +88,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Advertising Skills](https://github.com/realkimbarrett/advertising-skills) - Direct-response paid acquisition, positioning, funnel architecture, creative testing, ad copy, and performance diagnosis.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Claude Code skills for Google Ads, Meta Ads, SEO, GEO, local SEO, content planning, and goal-based marketing loops.
 - [Humblytics Revenue Attributor](https://github.com/Humblytics/humblytics-marketing-skills/blob/main/skills/revenue-attributor/SKILL.md) - Connect ad spend to revenue and evaluate true ROAS.
+- [Pipeyield Google Ads Analyst](https://github.com/Pipeyield/pipeyield-review/tree/main/plugin/skills/google-ads-analyst) - Review Google Ads search terms and show the spend on searches Pipeyield suggests excluding; needs a Pipeyield sign-in.
 - [SegmentStream AI Skills](https://segmentstream.com/ai-skills) - Official prompt catalogue for data quality, attribution models, audience/traffic quality, incremental tests, marginal ROAS, and budget decisions. *(Hosted resource)*
 
 ## Social, Community, and Creator Distribution
