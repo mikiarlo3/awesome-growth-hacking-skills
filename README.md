@@ -59,6 +59,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 ## SEO, GEO, AEO, and Discovery
 
 - [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - Technical SEO, content, schema, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), programmatic SEO, and audit evidence collection.
+- [Open Backlink Kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency Node.js CLI and SKILL.md workflow for white-hat backlink discovery, anchor-text risk auditing, GitHub PR merge tracking, live link verification, and official-API content syndication.
 - [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) - Official SEO/AEO and content-experimentation best-practice skills.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
