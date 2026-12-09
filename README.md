@@ -100,6 +100,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Hacker News Strategy](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hacker-news-strategy) - Show HN preparation and ethical distribution tactics.
 - [Developer Listening](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-listening) - Developer conversation monitoring across public communities.
 - [Creator UGC Marketing](https://github.com/Eronred/aso-skills/blob/main/skills/creator-ugc-marketing) - Creator program strategy, sourcing, hook angles, and measurement for app growth.
+- [OpenShortForm](https://github.com/Virlo-AI/openshortform) - Short-form video account audit for TikTok, YouTube Shorts and Instagram Reels that measures each post against the account's own typical views, flags likely bought reach, and returns what to film next; runs on a CSV, the official YouTube Data API or the account's own export, plus optional skills for niche breakouts, hooks and sounds via the Virlo API.
 
 ## Sales, SDR, ABM, and RevOps
 
