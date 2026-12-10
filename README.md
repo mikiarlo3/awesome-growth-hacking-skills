@@ -58,6 +58,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 
 ## SEO, GEO, AEO, and Discovery
 
+- [A7s Analytics](https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics) - Official MIT agent skill and 41-tool remote MCP server for installing `<2 KB` web & AI crawler analytics, migrating history from GA4/Plausible/Umami/Fathom/Matomo, and auditing Google Search Console SEO radars (Striking Distance, AI Overview CTR drops), Cloudflare 4xx/5xx paths, and first-touch revenue.
 - [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - Technical SEO, content, schema, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), programmatic SEO, and audit evidence collection.
 - [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) - Official SEO/AEO and content-experimentation best-practice skills.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
