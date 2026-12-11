@@ -100,7 +100,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Hacker News Strategy](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hacker-news-strategy) - Show HN preparation and ethical distribution tactics.
 - [Developer Listening](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-listening) - Developer conversation monitoring across public communities.
 - [Creator UGC Marketing](https://github.com/Eronred/aso-skills/blob/main/skills/creator-ugc-marketing) - Creator program strategy, sourcing, hook angles, and measurement for app growth.
-
+- [Cutline Drops](https://github.com/Robocular/cutline-mcp/tree/main/skills/cutline-drops) - Zero-auth remote MCP skill and batch CSV CLI (`v1.4.0`, MIT) for verifying live TikTok, Instagram Reels, and YouTube Shorts view counts, flagging suspicious engagement ratios, and computing creator clipping CPM payouts.
 ## Sales, SDR, ABM, and RevOps
 
 - [GTM Skills](https://github.com/LeadMagic/gtm-skills) - Sales, outbound, prospecting, RevOps, ABM, PLG, customer success, analytics, and automation.
