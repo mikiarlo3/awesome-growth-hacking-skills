@@ -42,6 +42,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [AI Marketing Suite](https://github.com/zubair-trabzada/ai-marketing-claude) - Comprehensive suite for website audits, copy generation, email sequences, social calendars, ads, funnels, competitor analysis, and reporting.
 - [Marketing Agent Skills](https://github.com/realjaymes/marketingagentskills) - Frameworks for strategy, positioning, content, research, experimentation, SEO, and lifecycle workflows.
 - [Bora Oz Tunc Skills](https://github.com/boraoztunc/skills) - Copywriting, advertising, SEO, content strategy, landing pages, pricing, CRO, analytics, and app-store screenshots.
+- [Growth Skills](https://github.com/pengirlchetna/growth-skills) - 32 skills across AEO, SEO, Google Ads, Meta Ads, CRO, outbound and creative testing, including CPA spike diagnosis, A/B test maths and AI visibility audits.
 
 ## Strategy, Positioning, and Brand
 
@@ -63,6 +64,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
 - [Aaron Technical SEO Checker](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/tune/technical-seo-checker) - Automated technical SEO review and remediation.
+- [AEO Skills](https://github.com/pengirlchetna/aeo-skills) - AI visibility audits, answer monitoring across ChatGPT, Perplexity, Gemini and AI Overviews, citation source gaps, and page fixes for being cited.
 
 ## CRO, Websites, and Funnel Design
 
@@ -107,6 +109,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude) - Prospecting, BANT/MEDDIC qualification, decision-makers, outreach, meeting prep, proposals, objections, ICP, and reporting.
 - [GTM Agents](https://github.com/gtmagents/gtm-agents) - GTM marketplace with sales, marketing, growth, CS, RevOps, and workflow orchestration plugins.
 - [AgentFactory Business Plugins](https://github.com/panaversity/agentfactory-business-plugins) - Business plugins including sales-revops-marketing and commercial workflows.
+- [GTM Engineering Skills](https://github.com/pengirlchetna/gtm-engineering-skills) - Signal-based lead lists, ICP signal maps, cold email sequences, DM outreach, tracking plans, attribution reconciliation and GTM stack audits.
 
 ## Product-Led Growth and Experimentation
 
