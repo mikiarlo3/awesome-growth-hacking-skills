@@ -63,6 +63,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
 - [Aaron Technical SEO Checker](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/tune/technical-seo-checker) - Automated technical SEO review and remediation.
+- [Vaneform Website Traffic Lookup](https://github.com/vaneform/vaneform-mcp/blob/main/skills/website-traffic-lookup/SKILL.md) - Query website monthly visit estimates, traffic sources, top countries, and bulk domain comparisons via REST API or hosted MCP.
 
 ## CRO, Websites, and Funnel Design
 
