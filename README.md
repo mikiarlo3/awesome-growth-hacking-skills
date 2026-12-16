@@ -59,6 +59,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 ## SEO, GEO, AEO, and Discovery
 
 - [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - Technical SEO, content, schema, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), programmatic SEO, and audit evidence collection.
+- [EveryInfra SEO Skills](https://github.com/everyinfra/seo-skills) - Open-source global SEO and GEO agent skills with 56 stdlib scripts covering 18 markets, crawler/schema audits, pSEO, and CWV.
 - [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) - Official SEO/AEO and content-experimentation best-practice skills.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
