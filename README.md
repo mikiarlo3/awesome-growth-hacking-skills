@@ -107,6 +107,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude) - Prospecting, BANT/MEDDIC qualification, decision-makers, outreach, meeting prep, proposals, objections, ICP, and reporting.
 - [GTM Agents](https://github.com/gtmagents/gtm-agents) - GTM marketplace with sales, marketing, growth, CS, RevOps, and workflow orchestration plugins.
 - [AgentFactory Business Plugins](https://github.com/panaversity/agentfactory-business-plugins) - Business plugins including sales-revops-marketing and commercial workflows.
+- [FirstSales Skills](https://github.com/firstsalesio/firstsales-skills) - Agent skills (SKILL.md) that run outbound cold email work through the FirstSales CLI: campaign results, contacts, reply inbox and lead signals, with every write shown as a dry run first.
 
 ## Product-Led Growth and Experimentation
 
