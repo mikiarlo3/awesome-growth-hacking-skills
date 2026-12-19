@@ -63,6 +63,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
 - [Aaron Technical SEO Checker](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/tune/technical-seo-checker) - Automated technical SEO review and remediation.
+- [BoringRank SEO & AEO MCP](https://github.com/boringrank/boringrank-seo-mcp) - Open-source (MIT) zero-dependency Python MCP server and 9-layer backlink audit rubric for logged-out HTML backlink/`rel` verification, silent `noindex` & AI-crawler (`GPTBot`/`PerplexityBot`/`ClaudeBot`) readiness checks, backed by [BoringRank](https://boringrank.com/) (2,077 audited directories & live demo).
 
 ## CRO, Websites, and Funnel Design
 
