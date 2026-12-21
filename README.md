@@ -64,6 +64,8 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Aaron GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer) - Optimization for AI search engines and AI Overviews.
 - [Aaron Technical SEO Checker](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/tune/technical-seo-checker) - Automated technical SEO review and remediation.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local audits (16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, SSR meta/JSON-LD/HTML structure) plus 6 optional SupaSEO cloud tools for 12-engine AI citation tracking and competitor GEO gaps.
+
 ## CRO, Websites, and Funnel Design
 
 - [Humblytics Marketing Skills](https://github.com/Humblytics/humblytics-marketing-skills) - Live-data CRO, A/B testing, heatmaps, revenue attribution, and funnels. Includes MCP integration for live analytics.
