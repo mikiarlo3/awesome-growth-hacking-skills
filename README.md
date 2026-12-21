@@ -92,6 +92,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 
 ## Social, Community, and Creator Distribution
 
+- [B2B Sponsorship Shortlist](https://github.com/timkeeeeeen/b2b-creator-shortlist/blob/main/skills/b2b-sponsorship-shortlist/SKILL.md) - Compare newsletters, podcasts and creators against a campaign brief using sponsor history, topic fit and published rates.
 - [Social Media Skills](https://github.com/blacktwist/social-media-skills) - Social strategy, content calendars, platform strategy, posts, threads, carousels, captions, repurposing, and analytics.
 - [Typefully Agent Skills](https://github.com/typefully/agent-skills) - Drafting, scheduling, and managing posts across X, LinkedIn, Threads, Bluesky, Mastodon, and Substack Notes.
 - [Composio Twitter Algorithm Optimizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer) - Tweet analysis and rewriting for maximum algorithmic reach.
