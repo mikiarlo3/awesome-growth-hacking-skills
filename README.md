@@ -92,6 +92,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 
 ## Social, Community, and Creator Distribution
 
+- **[A1 Lane Social Publishing Skills](https://github.com/a1lane/a1lane-mcp/tree/main/skills)** - Seven installable workflow skills for scheduling, cross-posting videos, client approvals, and post-publish delivery receipt verification across 12 social platforms, plus 6 community connectors ([MCP docs](https://a1lane.ai/mcp)).
 - [Social Media Skills](https://github.com/blacktwist/social-media-skills) - Social strategy, content calendars, platform strategy, posts, threads, carousels, captions, repurposing, and analytics.
 - [Typefully Agent Skills](https://github.com/typefully/agent-skills) - Drafting, scheduling, and managing posts across X, LinkedIn, Threads, Bluesky, Mastodon, and Substack Notes.
 - [Composio Twitter Algorithm Optimizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer) - Tweet analysis and rewriting for maximum algorithmic reach.
