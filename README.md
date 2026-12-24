@@ -100,6 +100,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Hacker News Strategy](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hacker-news-strategy) - Show HN preparation and ethical distribution tactics.
 - [Developer Listening](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-listening) - Developer conversation monitoring across public communities.
 - [Creator UGC Marketing](https://github.com/Eronred/aso-skills/blob/main/skills/creator-ugc-marketing) - Creator program strategy, sourcing, hook angles, and measurement for app growth.
+- [Fore Promote](https://github.com/tatasun-vip/fore-claude-plugin/tree/main/plugins/fore-promote/skills/fore-promote) - Drafts an affiliate post for hand-drawn Chinese blessing seals in English or Chinese: picks a product, adapts the copy to the target channel, and returns a tracked referral link with the required disclosure. Bundles an MCP server for the catalogue and link building.
 
 ## Sales, SDR, ABM, and RevOps
 
