@@ -96,6 +96,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [Typefully Agent Skills](https://github.com/typefully/agent-skills) - Drafting, scheduling, and managing posts across X, LinkedIn, Threads, Bluesky, Mastodon, and Substack Notes.
 - [Composio Twitter Algorithm Optimizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer) - Tweet analysis and rewriting for maximum algorithmic reach.
 - [Developer Marketing Skills](https://github.com/jonathimer/devmarketing-skills) - Developer content, documentation, community management, developer SEO, lead generation, onboarding, and DevRel workflows.
+- [OneFeedAPI WeChat Channels Cut Sheet](https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet) - Turn a saved transcript into a clip list with source timestamps and a duration check that counts overlapping footage once.
 - [Open Source Marketing](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/open-source-marketing) - Strategies for open-source distribution and developer adoption.
 - [Hacker News Strategy](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hacker-news-strategy) - Show HN preparation and ethical distribution tactics.
 - [Developer Listening](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-listening) - Developer conversation monitoring across public communities.
