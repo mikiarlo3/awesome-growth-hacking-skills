@@ -58,6 +58,8 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 
 ## SEO, GEO, AEO, and Discovery
 
+- [RankInPublic Agents](https://github.com/sonnet35/rankinpublic-agents) — Agent skill and zero-auth remote MCP server (`https://rankinpublic.xyz/api/mcp`) for submitting SaaS products to RankInPublic (DR 55) and verifying free dofollow backlinks.
+
 - [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - Technical SEO, content, schema, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization), programmatic SEO, and audit evidence collection.
 - [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) - Official SEO/AEO and content-experimentation best-practice skills.
 - [Aaron Keyword Research](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/survey/keyword-research) - Deep keyword research and topical clustering workflows.
