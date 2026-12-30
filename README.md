@@ -78,6 +78,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 
 ## Email, Lifecycle, and Retention
 
+- [Chappie](https://github.com/808enzo/chappie) - Plan welcome emails, time repeat purchase reminders and test win-back campaigns against a control group.
 - [Email Marketing Bible](https://github.com/CosmoBlk/email-marketing-bible) - Comprehensive guide and skills for email automation, flows, deliverability, analytics, compliance, email design, cold email, SMS/RCS, and industry playbooks.
 - [Email Skills](https://github.com/chunkydotdev/email-skills) - Deep email expertise covering deliverability, sender authentication, sequences, lifecycle emails, content quality, compliance, operations, inbound processing, and security.
 - [Claude Email](https://github.com/AgriciDaniel/claude-email) - Inbox triage, email copy frameworks (PAS, AIDA, BAB), pre-send quality review, deliverability audits, automation sequences, and marketing planning.
