@@ -119,6 +119,7 @@ Broad, multi-discipline libraries that cover the entire marketing stack.
 - [ASO Agent System](https://github.com/alirezarezvani/claude-code-aso-skill) - ASO research, metadata, competitor analysis, testing, launch, and optimization for Apple and Google Play.
 - [App Store ASO](https://github.com/TimBroddin/skills/tree/main/skills/app-store-aso) - Apple App Store metadata, competitive analysis, screenshots, and keyword/rank tracking support.
 - [E-Commerce Skills](https://github.com/nexscope-ai/eCommerce-Skills) - Marketplace and DTC growth across Shopify, Amazon, eBay, Etsy, TikTok Shop, Walmart, pricing, reviews, content, paid media, and retention.
+- [WareRushAI](https://warerushai.com) - Omnichannel e-commerce and marketplace growth platform with real-time sync across 30+ webshop engines and 165+ Mirakl marketplaces, plus a margin-protected Dynamic Repricer.
 
 ## Marketing Operations, Automation, and Reporting
 
